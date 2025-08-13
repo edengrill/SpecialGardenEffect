@@ -14,10 +14,10 @@ public:
 private:
     SpectralLensAudioProcessor& audioProcessor;
     
-    juce::Slider amountSlider;
-    juce::Slider motionSlider;
-    juce::Slider mixSlider;
-    juce::Slider gainSlider;
+    juce::Slider warpIntensitySlider;
+    juce::Slider animationSpeedSlider;
+    juce::Slider dryWetBalanceSlider;
+    juce::Slider outputGainSlider;
     
     std::vector<std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment>> sliderAttachments;
     

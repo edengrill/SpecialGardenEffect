@@ -12,22 +12,22 @@ SpectralLensAudioProcessorEditor::SpectralLensAudioProcessorEditor(SpectralLensA
         addAndMakeVisible(slider);
     };
     
-    setupSlider(amountSlider);
-    setupSlider(motionSlider);
-    setupSlider(mixSlider, "%");
-    setupSlider(gainSlider, " dB");
+    setupSlider(warpIntensitySlider);
+    setupSlider(animationSpeedSlider);
+    setupSlider(dryWetBalanceSlider, "%");
+    setupSlider(outputGainSlider, " dB");
     
     // Parameter attachments
     auto& state = audioProcessor.getState();
         
     sliderAttachments.push_back(std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(
-        state, "amount", amountSlider));
+        state, "strength", warpIntensitySlider));
     sliderAttachments.push_back(std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(
-        state, "motion", motionSlider));
+        state, "speed", animationSpeedSlider));
     sliderAttachments.push_back(std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(
-        state, "mix", mixSlider));
+        state, "blend", dryWetBalanceSlider));
     sliderAttachments.push_back(std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(
-        state, "gain", gainSlider));
+        state, "gain", outputGainSlider));
         
     // Latency display
     latencyLabel.setText("FFT Size: " + juce::String(SpectralLensAudioProcessor::fftSize) +
@@ -53,7 +53,7 @@ void SpectralLensAudioProcessorEditor::resized()
     const int controlHeight = 24;
     const int spacing = 10;
     
-    for (auto* slider : { &amountSlider, &motionSlider, &mixSlider, &gainSlider })
+    for (auto* slider : { &warpIntensitySlider, &animationSpeedSlider, &dryWetBalanceSlider, &outputGainSlider })
     {
         slider->setBounds(area.removeFromTop(controlHeight));
         area.removeFromTop(spacing);

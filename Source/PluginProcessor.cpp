@@ -7,10 +7,10 @@ SpectralLensAudioProcessor::SpectralLensAudioProcessor()
                     .withOutput("Output", juce::AudioChannelSet::stereo(), true)),
       state(*this, nullptr, "Parameters",
             {
-                std::make_unique<juce::AudioParameterFloat>("amount", "Amount", 0.0f, 1.0f, 0.5f),
-                std::make_unique<juce::AudioParameterFloat>("motion", "Motion", 0.0f, 1.0f, 0.5f),
-                std::make_unique<juce::AudioParameterFloat>("mix", "Mix", 0.0f, 1.0f, 0.5f),
-                std::make_unique<juce::AudioParameterFloat>("gain", "Output Gain", -24.0f, 24.0f, 0.0f)
+                std::make_unique<juce::AudioParameterFloat>("strength", "Strength", 0.0f, 1.0f, 0.5f),
+                std::make_unique<juce::AudioParameterFloat>("speed", "Speed", 0.0f, 1.0f, 0.5f),
+                std::make_unique<juce::AudioParameterFloat>("blend", "Blend", 0.0f, 1.0f, 0.5f),
+                std::make_unique<juce::AudioParameterFloat>("gain", "Gain", -24.0f, 24.0f, 0.0f)
             })
 {
     window.resize(fftSize);
@@ -47,7 +47,7 @@ void SpectralLensAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, 
     const int numSamples = buffer.getNumSamples();
     const int numChannels = buffer.getNumChannels();
     
-    const float mix = state.getParameter("mix")->getValue();
+    const float dryWetBalance = state.getParameter("blend")->getValue();
     const float gainDb = state.getParameter("gain")->getValue() * 48.0f - 24.0f;
     const float gainLinear = std::pow(10.0f, gainDb / 20.0f);
     
@@ -112,7 +112,7 @@ void SpectralLensAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, 
             {
                 const float dry = channelData[sample + static_cast<int>(i)];
                 const float wet = std::clamp(outputBuffer[i], -1.0f, 1.0f);
-                channelData[sample + static_cast<int>(i)] = (dry * (1.0f - mix) + wet * mix) * gainLinear;
+                channelData[sample + static_cast<int>(i)] = (dry * (1.0f - dryWetBalance) + wet * dryWetBalance) * gainLinear;
             }
             
             // Shift output buffer
@@ -131,10 +131,10 @@ void SpectralLensAudioProcessor::processSpectralBlock(std::vector<float>& buffer
 
 void SpectralLensAudioProcessor::warp(std::vector<float>& data, std::size_t width, std::size_t height)
 {
-    const float amount = state.getParameter("amount")->getValue();
-    const float motion = state.getParameter("motion")->getValue();
+    const float warpIntensity = state.getParameter("strength")->getValue();
+    const float animationSpeed = state.getParameter("speed")->getValue();
     
-    warpTime += motion * 0.1f;
+    warpTime += animationSpeed * 0.1f;
     std::vector<float> temp = data;
     
     for (std::size_t y = 0; y < height; ++y)
@@ -143,9 +143,9 @@ void SpectralLensAudioProcessor::warp(std::vector<float>& data, std::size_t widt
         {
             // Generate displacement using Perlin noise
             float dx = noise.noise(static_cast<float>(x) * 0.1f + warpTime, 
-                                 static_cast<float>(y) * 0.1f) * amount * static_cast<float>(width) * 0.25f;
+                                 static_cast<float>(y) * 0.1f) * warpIntensity * static_cast<float>(width) * 0.25f;
             float dy = noise.noise(static_cast<float>(x) * 0.1f, 
-                                 static_cast<float>(y) * 0.1f + warpTime) * amount * static_cast<float>(height) * 0.25f;
+                                 static_cast<float>(y) * 0.1f + warpTime) * warpIntensity * static_cast<float>(height) * 0.25f;
             
             // Sample with bilinear interpolation
             float sx = static_cast<float>(x) + dx;
