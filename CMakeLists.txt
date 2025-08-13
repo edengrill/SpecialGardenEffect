@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.15)
 
-project(SpectralLens VERSION 1.0.0)
+project(SpectralLens VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_subdirectory(/Users/edengrill/JUCE JUCE)
 
 juce_add_plugin(SpectralLens
-    VERSION 1.0.0
+    VERSION 1.1.0
     COMPANY_NAME "YourCompany"
     BUNDLE_ID "com.yourcompany.SpectralLensWarp"
     PLUGIN_MANUFACTURER_CODE "Ymfg"
