@@ -8,7 +8,7 @@ SpectralLensAudioProcessor::SpectralLensAudioProcessor()
       state(*this, nullptr, "Parameters",
             {
                 std::make_unique<juce::AudioParameterFloat>("strength", "Strength", 0.0f, 1.0f, 0.5f),
-                std::make_unique<juce::AudioParameterFloat>("speed", "Speed", 0.0f, 1.0f, 0.5f),
+                std::make_unique<juce::AudioParameterFloat>("motion", "Motion", 0.0f, 1.0f, 0.5f),
                 std::make_unique<juce::AudioParameterFloat>("blend", "Blend", 0.0f, 1.0f, 0.5f),
                 std::make_unique<juce::AudioParameterFloat>("gain", "Gain", -24.0f, 24.0f, 0.0f)
             })
@@ -132,7 +132,7 @@ void SpectralLensAudioProcessor::processSpectralBlock(std::vector<float>& buffer
 void SpectralLensAudioProcessor::warp(std::vector<float>& data, std::size_t width, std::size_t height)
 {
     const float warpIntensity = state.getParameter("strength")->getValue();
-    const float animationSpeed = state.getParameter("speed")->getValue();
+    const float animationSpeed = state.getParameter("motion")->getValue();
     
     warpTime += animationSpeed * 0.1f;
     std::vector<float> temp = data;
