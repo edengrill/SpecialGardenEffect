@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+ad6d2eada7e9aef258876878123a463a SpectralLens_artefacts/JuceLibraryCode/JuceHeader.h
+2a4a46dd89bd848c6721ae38020f32af SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo
+ec23b5d5d4f4730bb5405e6097f2f6ec SpectralLens_artefacts/JuceLibraryCode/SpectralLens_VST3/PkgInfo
