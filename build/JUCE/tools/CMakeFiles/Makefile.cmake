@@ -121,6 +121,11 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/Applications/CMake.app/Contents/share/cmake-4.1/Modules/Platform/Linker/Apple-AppleClang.cmake"
   "/Applications/CMake.app/Contents/share/cmake-4.1/Modules/Platform/UnixPaths.cmake"
   "/Applications/CMake.app/Contents/share/cmake-4.1/Modules/WriteBasicConfigVersionFile.cmake"
+  "CMakeFiles/4.1.0-rc1/CMakeCCompiler.cmake"
+  "CMakeFiles/4.1.0-rc1/CMakeCXXCompiler.cmake"
+  "CMakeFiles/4.1.0-rc1/CMakeSystem.cmake"
+  "CMakeFiles/VerifyGlobs.cmake"
+  "CMakeFiles/cmake.verify_globs"
   "/Users/edengrill/JUCE/CMakeLists.txt"
   "/Users/edengrill/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake"
   "/Users/edengrill/JUCE/extras/Build/CMake/JUCEConfig.cmake.in"
@@ -130,11 +135,6 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/Users/edengrill/JUCE/extras/Build/CMakeLists.txt"
   "/Users/edengrill/JUCE/extras/Build/juceaide/CMakeLists.txt"
   "/Users/edengrill/JUCE/modules/CMakeLists.txt"
-  "CMakeFiles/4.1.0-rc1/CMakeCCompiler.cmake"
-  "CMakeFiles/4.1.0-rc1/CMakeCXXCompiler.cmake"
-  "CMakeFiles/4.1.0-rc1/CMakeSystem.cmake"
-  "CMakeFiles/VerifyGlobs.cmake"
-  "CMakeFiles/cmake.verify_globs"
   )
 
 # The corresponding makefile is:

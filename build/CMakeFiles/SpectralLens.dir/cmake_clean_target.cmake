@@ -1,3 +1,3 @@
 file(REMOVE_RECURSE
-  "SpectralLens_artefacts/libSpectralLens Warp_SharedCode.a"
+  "SpectralLens_artefacts/Release/libSpectralLens Warp_SharedCode.a"
 )

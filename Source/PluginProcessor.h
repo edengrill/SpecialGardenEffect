@@ -2,11 +2,11 @@
 #include <JuceHeader.h>
 #include "PerlinNoise.h"
 
-class SpectralLensAudioProcessor : public juce::AudioProcessor, public juce::AudioProcessorValueTreeState::Listener
+class SpecialGardenEffectAudioProcessor : public juce::AudioProcessor, public juce::AudioProcessorValueTreeState::Listener
 {
 public:
-    SpectralLensAudioProcessor();
-    ~SpectralLensAudioProcessor() override;
+    SpecialGardenEffectAudioProcessor();
+    ~SpecialGardenEffectAudioProcessor() override;
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
     void releaseResources() override;
@@ -52,5 +52,5 @@ private:
     PerlinNoise2D noise;
     float warpTime = 0.0f;
     
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (SpectralLensAudioProcessor)
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (SpecialGardenEffectAudioProcessor)
 };

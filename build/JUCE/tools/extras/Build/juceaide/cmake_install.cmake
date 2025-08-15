@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/edengrill/SpectralLens/build/JUCE/tools/extras/Build/juceaide/install_local_manifest.txt"
+  file(WRITE "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/tools/extras/Build/juceaide/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

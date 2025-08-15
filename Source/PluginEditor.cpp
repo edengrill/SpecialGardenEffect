@@ -1,7 +1,7 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 
-SpectralLensAudioProcessorEditor::SpectralLensAudioProcessorEditor(SpectralLensAudioProcessor& p)
+SpecialGardenEffectAudioProcessorEditor::SpecialGardenEffectAudioProcessorEditor(SpecialGardenEffectAudioProcessor& p)
     : AudioProcessorEditor(&p), audioProcessor(p)
 {
     // Sliders
@@ -30,24 +30,24 @@ SpectralLensAudioProcessorEditor::SpectralLensAudioProcessorEditor(SpectralLensA
         state, "gain", outputGainSlider));
         
     // Latency display
-    latencyLabel.setText("FFT Size: " + juce::String(SpectralLensAudioProcessor::fftSize) +
-                        " | Latency: " + juce::String(SpectralLensAudioProcessor::fftSize - SpectralLensAudioProcessor::hopSize) +
+    latencyLabel.setText("FFT Size: " + juce::String(SpecialGardenEffectAudioProcessor::fftSize) +
+                        " | Latency: " + juce::String(SpecialGardenEffectAudioProcessor::fftSize - SpecialGardenEffectAudioProcessor::hopSize) +
                         " samples", juce::dontSendNotification);
     addAndMakeVisible(latencyLabel);
     
     setSize(400, 200);
 }
 
-SpectralLensAudioProcessorEditor::~SpectralLensAudioProcessorEditor()
+SpecialGardenEffectAudioProcessorEditor::~SpecialGardenEffectAudioProcessorEditor()
 {
 }
 
-void SpectralLensAudioProcessorEditor::paint(juce::Graphics& g)
+void SpecialGardenEffectAudioProcessorEditor::paint(juce::Graphics& g)
 {
     g.fillAll(getLookAndFeel().findColour(juce::ResizableWindow::backgroundColourId));
 }
 
-void SpectralLensAudioProcessorEditor::resized()
+void SpecialGardenEffectAudioProcessorEditor::resized()
 {
     auto area = getLocalBounds().reduced(20);
     const int controlHeight = 24;

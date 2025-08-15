@@ -1,11 +1,11 @@
 {
 	"InstallScripts" : 
 	[
-		"/Users/edengrill/SpectralLens/build/cmake_install.cmake",
-		"/Users/edengrill/SpectralLens/build/JUCE/cmake_install.cmake",
-		"/Users/edengrill/SpectralLens/build/JUCE/modules/cmake_install.cmake",
-		"/Users/edengrill/SpectralLens/build/JUCE/extras/Build/cmake_install.cmake",
-		"/Users/edengrill/SpectralLens/build/JUCE/extras/Build/juceaide/cmake_install.cmake"
+		"/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/cmake_install.cmake",
+		"/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/cmake_install.cmake",
+		"/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/modules/cmake_install.cmake",
+		"/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/extras/Build/cmake_install.cmake",
+		"/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/extras/Build/juceaide/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

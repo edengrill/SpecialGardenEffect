@@ -1,7 +1,7 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 
-SpectralLensAudioProcessor::SpectralLensAudioProcessor()
+SpecialGardenEffectAudioProcessor::SpecialGardenEffectAudioProcessor()
     : AudioProcessor(BusesProperties()
                     .withInput("Input", juce::AudioChannelSet::stereo(), true)
                     .withOutput("Output", juce::AudioChannelSet::stereo(), true)),
@@ -23,24 +23,24 @@ SpectralLensAudioProcessor::SpectralLensAudioProcessor()
     fftBuffer.resize(fftSize * 2); // Complex FFT buffer
 }
 
-SpectralLensAudioProcessor::~SpectralLensAudioProcessor()
+SpecialGardenEffectAudioProcessor::~SpecialGardenEffectAudioProcessor()
 {
 }
 
-void SpectralLensAudioProcessor::parameterChanged(const juce::String& parameterID, float newValue)
+void SpecialGardenEffectAudioProcessor::parameterChanged(const juce::String& parameterID, float newValue)
 {
 }
 
-void SpectralLensAudioProcessor::prepareToPlay(double /*sampleRate*/, int /*samplesPerBlock*/)
+void SpecialGardenEffectAudioProcessor::prepareToPlay(double /*sampleRate*/, int /*samplesPerBlock*/)
 {
     std::fill(outputBuffer.begin(), outputBuffer.end(), 0.0f);
 }
 
-void SpectralLensAudioProcessor::releaseResources()
+void SpecialGardenEffectAudioProcessor::releaseResources()
 {
 }
 
-void SpectralLensAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::MidiBuffer& /*midiMessages*/)
+void SpecialGardenEffectAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::MidiBuffer& /*midiMessages*/)
 {
     juce::ScopedNoDenormals noDenormals;
     
@@ -122,14 +122,14 @@ void SpectralLensAudioProcessor::processBlock(juce::AudioBuffer<float>& buffer, 
     }
 }
 
-void SpectralLensAudioProcessor::processSpectralBlock(std::vector<float>& buffer, int numFrames)
+void SpecialGardenEffectAudioProcessor::processSpectralBlock(std::vector<float>& buffer, int numFrames)
 {
     const std::size_t width = static_cast<std::size_t>(numFrames);
     const std::size_t height = numBins;
     warp(buffer, width, height);
 }
 
-void SpectralLensAudioProcessor::warp(std::vector<float>& data, std::size_t width, std::size_t height)
+void SpecialGardenEffectAudioProcessor::warp(std::vector<float>& data, std::size_t width, std::size_t height)
 {
     const float warpIntensity = state.getParameter("strength")->getValue();
     const float animationSpeed = state.getParameter("motion")->getValue();
@@ -178,19 +178,19 @@ void SpectralLensAudioProcessor::warp(std::vector<float>& data, std::size_t widt
     data = temp;
 }
 
-juce::AudioProcessorEditor* SpectralLensAudioProcessor::createEditor()
+juce::AudioProcessorEditor* SpecialGardenEffectAudioProcessor::createEditor()
 {
     return new juce::GenericAudioProcessorEditor(*this);
 }
 
-void SpectralLensAudioProcessor::getStateInformation(juce::MemoryBlock& destData)
+void SpecialGardenEffectAudioProcessor::getStateInformation(juce::MemoryBlock& destData)
 {
     auto treeState = state.copyState();
     std::unique_ptr<juce::XmlElement> xml(treeState.createXml());
     copyXmlToBinary(*xml, destData);
 }
 
-void SpectralLensAudioProcessor::setStateInformation(const void* data, int sizeInBytes)
+void SpecialGardenEffectAudioProcessor::setStateInformation(const void* data, int sizeInBytes)
 {
     std::unique_ptr<juce::XmlElement> xmlState(getXmlFromBinary(data, sizeInBytes));
     if (xmlState.get() != nullptr)
@@ -199,5 +199,5 @@ void SpectralLensAudioProcessor::setStateInformation(const void* data, int sizeI
 
 juce::AudioProcessor* JUCE_CALLTYPE createPluginFilter()
 {
-    return new SpectralLensAudioProcessor();
+    return new SpecialGardenEffectAudioProcessor();
 }

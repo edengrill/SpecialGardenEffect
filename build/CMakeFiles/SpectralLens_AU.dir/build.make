@@ -53,10 +53,10 @@ RM = /Applications/CMake.app/Contents/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/edengrill/SpectralLens
+CMAKE_SOURCE_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/edengrill/SpectralLens/build
+CMAKE_BINARY_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build"
 
 # Include any dependencies generated for this target.
 include CMakeFiles/SpectralLens_AU.dir/depend.make
@@ -70,8 +70,8 @@ include CMakeFiles/SpectralLens_AU.dir/progress.make
 include CMakeFiles/SpectralLens_AU.dir/flags.make
 
 SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo"
-	JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Debug/juceaide pkginfo AU /Users/edengrill/SpectralLens/build/SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Generating SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo"
+	JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Debug/juceaide pkginfo AU "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo"
 
 CMakeFiles/SpectralLens_AU.dir/codegen:
 .PHONY : CMakeFiles/SpectralLens_AU.dir/codegen
@@ -79,7 +79,7 @@ CMakeFiles/SpectralLens_AU.dir/codegen:
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.i: cmake_force
@@ -93,7 +93,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.i: cmake_force
@@ -107,7 +107,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.i: cmake_force
@@ -121,7 +121,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.i: cmake_force
@@ -135,7 +135,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.i: cmake_force
@@ -149,7 +149,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.i: cmake_force
@@ -163,7 +163,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.i: cmake_force
@@ -177,7 +177,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.i: cmake_force
@@ -191,7 +191,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.i: cmake_force
@@ -205,7 +205,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.i: cmake_force
@@ -219,7 +219,7 @@ CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_cl
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o: CMakeFiles/SpectralLens_AU.dir/flags.make
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o: /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o: CMakeFiles/SpectralLens_AU.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o -MF CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o.d -o CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o -c /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm
 
 CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.i: cmake_force
@@ -247,28 +247,28 @@ SpectralLens_AU_OBJECTS = \
 # External object files for target SpectralLens_AU
 SpectralLens_AU_EXTERNAL_OBJECTS =
 
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/build.make
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: SpectralLens_artefacts/libSpectralLens\ Warp_SharedCode.a
-SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/edengrill/SpectralLens/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX CFBundle shared module \"SpectralLens_artefacts/AU/SpectralLens Warp.component/Contents/MacOS/SpectralLens Warp\""
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/build.make
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: SpectralLens_artefacts/Release/libSpectralLens\ Warp_SharedCode.a
+SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp: CMakeFiles/SpectralLens_AU.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_13) "Linking CXX CFBundle shared module \"SpectralLens_artefacts/Release/AU/SpectralLens Warp.component/Contents/MacOS/SpectralLens Warp\""
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/SpectralLens_AU.dir/link.txt --verbose=$(VERBOSE)
-	/Applications/CMake.app/Contents/bin/cmake -E copy /Users/edengrill/SpectralLens/build/SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo "/Users/edengrill/SpectralLens/build/SpectralLens_artefacts/AU/SpectralLens Warp.component/Contents"
-	/Applications/CMake.app/Contents/bin/cmake "-Dsrc=/Users/edengrill/SpectralLens/build/SpectralLens_artefacts/AU/SpectralLens Warp.component" -P /Users/edengrill/JUCE/extras/Build/CMake/checkBundleSigning.cmake
-	/Applications/CMake.app/Contents/bin/cmake "-Dsrc=/Users/edengrill/SpectralLens/build/SpectralLens_artefacts/AU/SpectralLens Warp.component" -Ddest=/Users/edengrill/Library/Audio/Plug-Ins/Components -P /Users/edengrill/JUCE/extras/Build/CMake/copyDir.cmake
+	/Applications/CMake.app/Contents/bin/cmake -E copy "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/Release/AU/SpectralLens Warp.component/Contents"
+	/Applications/CMake.app/Contents/bin/cmake "-Dsrc=/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/Release/AU/SpectralLens Warp.component" -P /Users/edengrill/JUCE/extras/Build/CMake/checkBundleSigning.cmake
+	/Applications/CMake.app/Contents/bin/cmake "-Dsrc=/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/Release/AU/SpectralLens Warp.component" -Ddest=/Users/edengrill/Library/Audio/Plug-Ins/Components -P /Users/edengrill/JUCE/extras/Build/CMake/copyDir.cmake
 
 # Rule to build all files generated by this target.
-CMakeFiles/SpectralLens_AU.dir/build: SpectralLens_artefacts/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp
+CMakeFiles/SpectralLens_AU.dir/build: SpectralLens_artefacts/Release/AU/SpectralLens\ Warp.component/Contents/MacOS/SpectralLens\ Warp
 .PHONY : CMakeFiles/SpectralLens_AU.dir/build
 
 CMakeFiles/SpectralLens_AU.dir/clean:
@@ -276,6 +276,6 @@ CMakeFiles/SpectralLens_AU.dir/clean:
 .PHONY : CMakeFiles/SpectralLens_AU.dir/clean
 
 CMakeFiles/SpectralLens_AU.dir/depend: SpectralLens_artefacts/JuceLibraryCode/SpectralLens_AU/PkgInfo
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/edengrill/SpectralLens /Users/edengrill/SpectralLens /Users/edengrill/SpectralLens/build /Users/edengrill/SpectralLens/build /Users/edengrill/SpectralLens/build/CMakeFiles/SpectralLens_AU.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles/SpectralLens_AU.dir/DependInfo.cmake" "--color=$(COLOR)"
 .PHONY : CMakeFiles/SpectralLens_AU.dir/depend
 

@@ -57,10 +57,10 @@ RM = /Applications/CMake.app/Contents/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/edengrill/SpectralLens
+CMAKE_SOURCE_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/edengrill/SpectralLens/build
+CMAKE_BINARY_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/edengrill/SpectralLens/build/CMakeFiles /Users/edengrill/SpectralLens/build/JUCE/extras/Build//CMakeFiles/progress.marks
-	cd /Users/edengrill/SpectralLens/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/edengrill/SpectralLens/build/CMakeFiles 0
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -E cmake_progress_start "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/extras/Build//CMakeFiles/progress.marks"
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/all
+	$(CMAKE_COMMAND) -E cmake_progress_start "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/edengrill/SpectralLens/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/clean
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,18 +148,18 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/edengrill/SpectralLens/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/preinstall
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/edengrill/SpectralLens/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/preinstall
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 JUCE/extras/Build/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -P /Users/edengrill/SpectralLens/build/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -P "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles/VerifyGlobs.cmake"
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Help Target
@@ -185,7 +185,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -P /Users/edengrill/SpectralLens/build/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -P "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles/VerifyGlobs.cmake"
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

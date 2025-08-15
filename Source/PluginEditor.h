@@ -2,17 +2,17 @@
 #include <JuceHeader.h>
 #include "PluginProcessor.h"
 
-class SpectralLensAudioProcessorEditor : public juce::AudioProcessorEditor
+class SpecialGardenEffectAudioProcessorEditor : public juce::AudioProcessorEditor
 {
 public:
-    explicit SpectralLensAudioProcessorEditor(SpectralLensAudioProcessor&);
-    ~SpectralLensAudioProcessorEditor() override;
+    explicit SpecialGardenEffectAudioProcessorEditor(SpecialGardenEffectAudioProcessor&);
+    ~SpecialGardenEffectAudioProcessorEditor() override;
 
     void paint(juce::Graphics&) override;
     void resized() override;
 
 private:
-    SpectralLensAudioProcessor& audioProcessor;
+    SpecialGardenEffectAudioProcessor& audioProcessor;
     
     juce::Slider warpIntensitySlider;
     juce::Slider animationSpeedSlider;
@@ -23,5 +23,5 @@ private:
     
     juce::Label latencyLabel;
     
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (SpectralLensAudioProcessorEditor)
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (SpecialGardenEffectAudioProcessorEditor)
 };

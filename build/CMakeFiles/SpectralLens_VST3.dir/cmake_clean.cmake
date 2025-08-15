@@ -22,8 +22,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SpectralLens_VST3.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o"
   "CMakeFiles/SpectralLens_VST3.dir/Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o.d"
   "SpectralLens_artefacts/JuceLibraryCode/SpectralLens_VST3/PkgInfo"
-  "SpectralLens_artefacts/VST3/SpectralLens Warp.vst3/Contents/MacOS/SpectralLens Warp"
-  "SpectralLens_artefacts/VST3/SpectralLens Warp.vst3/Contents/MacOS/SpectralLens Warp.pdb"
+  "SpectralLens_artefacts/Release/VST3/SpectralLens Warp.vst3/Contents/MacOS/SpectralLens Warp"
+  "SpectralLens_artefacts/Release/VST3/SpectralLens Warp.vst3/Contents/MacOS/SpectralLens Warp.pdb"
 )
 
 # Per-language clean rules from dependency scanning.

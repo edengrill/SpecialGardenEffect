@@ -12,7 +12,7 @@ if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
     string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
            CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
   else()
-    set(CMAKE_INSTALL_CONFIG_NAME "")
+    set(CMAKE_INSTALL_CONFIG_NAME "Release")
   endif()
   message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
 endif()
@@ -39,18 +39,18 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/Users/edengrill/SpectralLens/build/JUCE/modules/cmake_install.cmake")
+  include("/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/modules/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/Users/edengrill/SpectralLens/build/JUCE/extras/Build/cmake_install.cmake")
+  include("/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/extras/Build/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/JUCE-7.0.9" TYPE FILE FILES
-    "/Users/edengrill/SpectralLens/build/JUCE/JUCEConfigVersion.cmake"
-    "/Users/edengrill/SpectralLens/build/JUCE/JUCEConfig.cmake"
+    "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/JUCEConfigVersion.cmake"
+    "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/JUCEConfig.cmake"
     "/Users/edengrill/JUCE/extras/Build/CMake/JUCECheckAtomic.cmake"
     "/Users/edengrill/JUCE/extras/Build/CMake/JUCEHelperTargets.cmake"
     "/Users/edengrill/JUCE/extras/Build/CMake/JUCEModuleSupport.cmake"
@@ -73,6 +73,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/edengrill/SpectralLens/build/JUCE/install_local_manifest.txt"
+  file(WRITE "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

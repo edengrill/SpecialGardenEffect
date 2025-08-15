@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<JUCERPROJECT id="SpLens" name="SpectralLens" projectType="audioplug" useAppConfig="0"
+<JUCERPROJECT id="SpGdn" name="Special Garden Effect" projectType="audioplug" useAppConfig="0"
               addUsingNamespaceToJuceHeader="0" displaySplashScreen="1" jucerFormatVersion="1"
               pluginFormats="buildAU,buildVST3" pluginCharacteristicsValue="pluginProducesMidiOut,pluginWantsMidiIn"
-              companyName="YourCompany" pluginManufacturerCode="Ymfg" pluginCode="Spln"
-              pluginChannelConfigs="{2,2}">
-  <MAINGROUP id="H6XCYR" name="SpectralLens">
+              companyName="Eden Grill" pluginManufacturerCode="Eden" pluginCode="SpGe"
+              pluginChannelConfigs="{2,2}" version="1.0.0">
+  <MAINGROUP id="H6XCYR" name="Special Garden Effect">
     <GROUP id="{4A9A7D98-6D41-B363-8326-42AD95719A41}" name="Source">
       <FILE id="QRx0ja" name="PluginProcessor.cpp" compile="1" resource="0"
             file="Source/PluginProcessor.cpp"/>
@@ -25,8 +25,8 @@
   <EXPORTFORMATS>
     <XCODE_MAC targetFolder="Builds/MacOSX">
       <CONFIGURATIONS>
-        <CONFIGURATION isDebug="1" name="Debug" targetName="SpectralLens"/>
-        <CONFIGURATION isDebug="0" name="Release" targetName="SpectralLens"/>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="Special Garden Effect"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Special Garden Effect"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
         <MODULEPATH id="juce_audio_basics" path="/Users/edengrill/JUCE/modules"/>
@@ -44,27 +44,6 @@
         <MODULEPATH id="juce_dsp" path="/Users/edengrill/JUCE/modules"/>
       </MODULEPATHS>
     </XCODE_MAC>
-    <VS2022 targetFolder="Builds/VisualStudio2022">
-      <CONFIGURATIONS>
-        <CONFIGURATION isDebug="1" name="Debug" targetName="SpectralLens"/>
-        <CONFIGURATION isDebug="0" name="Release" targetName="SpectralLens"/>
-      </CONFIGURATIONS>
-      <MODULEPATHS>
-        <MODULEPATH id="juce_audio_basics" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_audio_devices" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_audio_formats" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_audio_plugin_client" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_audio_processors" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_audio_utils" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_core" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_data_structures" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_events" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_graphics" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_gui_basics" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_gui_extra" path="/Users/edengrill/JUCE/modules"/>
-        <MODULEPATH id="juce_dsp" path="/Users/edengrill/JUCE/modules"/>
-      </MODULEPATHS>
-    </VS2022>
   </EXPORTFORMATS>
   <MODULES>
     <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>

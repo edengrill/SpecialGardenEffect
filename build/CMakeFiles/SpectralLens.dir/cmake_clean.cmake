@@ -32,8 +32,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o"
   "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o.d"
   "SpectralLens_artefacts/JuceLibraryCode/JuceHeader.h"
-  "SpectralLens_artefacts/libSpectralLens Warp_SharedCode.a"
-  "SpectralLens_artefacts/libSpectralLens Warp_SharedCode.pdb"
+  "SpectralLens_artefacts/Release/libSpectralLens Warp_SharedCode.a"
+  "SpectralLens_artefacts/Release/libSpectralLens Warp_SharedCode.pdb"
 )
 
 # Per-language clean rules from dependency scanning.

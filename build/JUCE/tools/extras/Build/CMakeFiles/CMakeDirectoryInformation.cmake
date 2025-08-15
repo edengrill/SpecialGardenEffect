@@ -3,7 +3,7 @@
 
 # Relative path conversion top directories.
 set(CMAKE_RELATIVE_PATH_TOP_SOURCE "/Users/edengrill/JUCE")
-set(CMAKE_RELATIVE_PATH_TOP_BINARY "/Users/edengrill/SpectralLens/build/JUCE/tools")
+set(CMAKE_RELATIVE_PATH_TOP_BINARY "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/JUCE/tools")
 
 # Force unix paths in dependencies.
 set(CMAKE_FORCE_UNIX_PATHS 1)

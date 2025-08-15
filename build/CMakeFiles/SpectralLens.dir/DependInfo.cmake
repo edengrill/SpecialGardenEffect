@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/edengrill/SpectralLens/Source/PluginEditor.cpp" "CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o" "gcc" "CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o.d"
-  "/Users/edengrill/SpectralLens/Source/PluginProcessor.cpp" "CMakeFiles/SpectralLens.dir/Source/PluginProcessor.cpp.o" "gcc" "CMakeFiles/SpectralLens.dir/Source/PluginProcessor.cpp.o.d"
+  "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/Source/PluginEditor.cpp" "CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o" "gcc" "CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o.d"
+  "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/Source/PluginProcessor.cpp" "CMakeFiles/SpectralLens.dir/Source/PluginProcessor.cpp.o" "gcc" "CMakeFiles/SpectralLens.dir/Source/PluginProcessor.cpp.o.d"
   "/Users/edengrill/JUCE/modules/juce_audio_basics/juce_audio_basics.mm" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o" "gcc" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o.d"
   "/Users/edengrill/JUCE/modules/juce_audio_devices/juce_audio_devices.mm" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o" "gcc" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o.d"
   "/Users/edengrill/JUCE/modules/juce_audio_formats/juce_audio_formats.mm" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o" "gcc" "CMakeFiles/SpectralLens.dir/Users/edengrill/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o.d"

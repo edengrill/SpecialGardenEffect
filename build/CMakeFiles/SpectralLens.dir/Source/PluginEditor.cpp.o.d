@@ -1,7 +1,7 @@
 CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o: \
-  /Users/edengrill/SpectralLens/Source/PluginEditor.cpp \
-  /Users/edengrill/SpectralLens/Source/PluginProcessor.h \
-  /Users/edengrill/SpectralLens/build/SpectralLens_artefacts/JuceLibraryCode/JuceHeader.h \
+  /Users/edengrill/Audio\ Dev/VST\ -\ Vibe\ Coding/SpectralLens_Fresh/Source/PluginEditor.cpp \
+  /Users/edengrill/Audio\ Dev/VST\ -\ Vibe\ Coding/SpectralLens_Fresh/Source/PluginProcessor.h \
+  /Users/edengrill/Audio\ Dev/VST\ -\ Vibe\ Coding/SpectralLens_Fresh/build/SpectralLens_artefacts/JuceLibraryCode/JuceHeader.h \
   /Users/edengrill/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client.h \
   /Users/edengrill/JUCE/modules/juce_gui_basics/juce_gui_basics.h \
   /Users/edengrill/JUCE/modules/juce_graphics/juce_graphics.h \
@@ -1413,7 +1413,7 @@ CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o: \
   /Users/edengrill/JUCE/modules/juce_dsp/widgets/juce_Limiter.h \
   /Users/edengrill/JUCE/modules/juce_dsp/widgets/juce_Phaser.h \
   /Users/edengrill/JUCE/modules/juce_dsp/widgets/juce_Chorus.h \
-  /Users/edengrill/SpectralLens/Source/PerlinNoise.h \
+  /Users/edengrill/Audio\ Dev/VST\ -\ Vibe\ Coding/SpectralLens_Fresh/Source/PerlinNoise.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/random \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/bernoulli_distribution.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_real_distribution.h \
@@ -1449,4 +1449,4 @@ CMakeFiles/SpectralLens.dir/Source/PluginEditor.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/student_t_distribution.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/uniform_random_bit_generator.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__random/weibull_distribution.h \
-  /Users/edengrill/SpectralLens/Source/PluginEditor.h
+  /Users/edengrill/Audio\ Dev/VST\ -\ Vibe\ Coding/SpectralLens_Fresh/Source/PluginEditor.h

@@ -53,10 +53,10 @@ RM = /Applications/CMake.app/Contents/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/edengrill/SpectralLens
+CMAKE_SOURCE_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/edengrill/SpectralLens/build
+CMAKE_BINARY_DIR = "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build"
 
 # Utility rule file for SpectralLens_All.
 
@@ -81,6 +81,6 @@ CMakeFiles/SpectralLens_All.dir/clean:
 .PHONY : CMakeFiles/SpectralLens_All.dir/clean
 
 CMakeFiles/SpectralLens_All.dir/depend:
-	cd /Users/edengrill/SpectralLens/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/edengrill/SpectralLens /Users/edengrill/SpectralLens /Users/edengrill/SpectralLens/build /Users/edengrill/SpectralLens/build /Users/edengrill/SpectralLens/build/CMakeFiles/SpectralLens_All.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build" "/Users/edengrill/Audio Dev/VST - Vibe Coding/SpectralLens_Fresh/build/CMakeFiles/SpectralLens_All.dir/DependInfo.cmake" "--color=$(COLOR)"
 .PHONY : CMakeFiles/SpectralLens_All.dir/depend
 
